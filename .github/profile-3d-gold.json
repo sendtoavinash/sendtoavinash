@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-gold.svg",
+  "backgroundColor": "#0B1020",
+  "foregroundColor": "#EDE6D6",
+  "strongColor": "#F3DDB0",
+  "weakColor": "#566079",
+  "radarColor": "#D9A75A",
+  "growingAnimation": true,
+  "contribColors": ["#161E33", "#4A3B25", "#8A6532", "#D9A75A", "#F3DDB0"]
+}

@@ -1,0 +1,4 @@
+.DS_Store
+# full-resolution source photo; only needed to rerun scripts/prepare_portrait.py
+assets/ProfessionalPortrait.png
+__pycache__/

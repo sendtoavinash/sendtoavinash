@@ -1,19 +1,34 @@
-# 💫 About Me:
-Senior Software Engineer with 7 years of experience designing and operating scalable backend systems across telecom, gov-tech, and enterprise domains. 🚀 Skilled in Java (8–21), Spring Boot, Microservices, Kafka, PostgreSQL, Redis, and event-driven architectures, with hands-on ownership of platforms sized for 1M+ daily transactions and 500K+ events/day in production.  <br><br>Proven impact: 30% faster API responses, 4x faster deployments with CI/CD, improved uptime and reliability through resilient, observable systems (tracing, logging, dashboards). ⚙️ Experienced in secure integrations with Salesforce, Mulesoft, and banking systems using Spring Security, OAuth2, JWT, and OWASP-aligned practices.  <br><br>Active in GenAI integration—LLM-backed services, summarization APIs, and schema-validated JSON outputs—backed by real projects like `sb3x-microservice-template`, `kafka-event-pipeline`, `llm-summarizer`, and `petcare-streams` on GitHub. 🤖 Certified in AWS and IT Architecture, delivering clean designs, production-ready code, and steady improvements in Agile teams.
+<div align="center">
 
+<img src="assets/hero.svg?v=1" alt="Avinash Upadhyay, Senior Full Stack Engineer. Java, Spring Boot, Kafka, PostgreSQL, Redis, AWS and GenAI. Open to collabs. A code editor cycles through a Kafka listener in Java, a reactive WebFlux API, an LLM summarizer and a Kubernetes deployment." width="100%" />
+<br/><br/>
+<img src="assets/about.svg?v=1" alt="What I do: distributed backends, event-driven systems, full stack and GenAI. Impact: 1M+ daily transactions, ~500K events/day, 30% lower p95 latency and DB load. Beyond the sprint: GenAI experiments, system design writing, Spring Boot for beginners." width="100%" />
+<br/><br/>
+<img src="assets/stack.svg?v=1" alt="Tech stack: Java, Spring Boot, Kafka, React, PostgreSQL, Redis, Docker, TypeScript, Kubernetes, Python, Next.js, Grafana, Prometheus, MongoDB, Claude and LangChain orbiting a core, plus grouped skills." width="100%" />
+<br/><br/>
+<img src="assets/pipeline.svg?v=1" alt="How my systems move: Salesforce, Mulesoft and REST traffic flows through Kafka to Spring Boot consumers backed by PostgreSQL and Redis." width="100%" />
+<br/><br/>
+<img src="assets/id-dashboard.svg?v=1" alt="Engineer ID badge and dashboard: 7+ years, 4 companies, 6 featured repos, 2 national platforms, years at each company, and what I'm building now." width="100%" />
+<br/><br/>
+<img src="assets/experience.svg?v=1" alt="Experience: TELUS Digital, Ernst & Young, Velocis Systems, Optus Infotech." width="100%" />
+<br/><br/>
+<img src="assets/title-projects.svg?v=1" alt="Selected work" width="100%" />
+<br/>
+<a href="https://github.com/sendtoavinash/llm-summarizer"><img src="assets/project-llm-summarizer.svg?v=1" alt="llm-summarizer" width="49%" /></a>
+<a href="https://github.com/sendtoavinash/ai-agent-template"><img src="assets/project-ai-agent-template.svg?v=1" alt="ai-agent-template" width="49%" /></a>
+<a href="https://github.com/sendtoavinash/kafka-event-pipeline"><img src="assets/project-kafka-event-pipeline.svg?v=1" alt="kafka-event-pipeline" width="49%" /></a>
+<a href="https://github.com/sendtoavinash/sb3x-microservice-template"><img src="assets/project-sb3x-microservice-template.svg?v=1" alt="sb3x-microservice-template" width="49%" /></a>
+<a href="https://github.com/sendtoavinash/petcare-streams"><img src="assets/project-petcare-streams.svg?v=1" alt="petcare-streams" width="49%" /></a>
+<a href="https://github.com/sendtoavinash/system-design-archive"><img src="assets/project-system-design-archive.svg?v=1" alt="system-design-archive" width="49%" /></a>
+<br/><br/>
+<img src="assets/title-activity.svg?v=1" alt="Contribution city" width="100%" />
+<img src="profile-3d-contrib/profile-gold.svg?v=1" alt="3D contribution city, refreshed daily" width="100%" />
+<br/><br/>
+<img src="assets/connect.svg?v=1" alt="Let's build something reliable. Email sendtoavinash@outlook.com. Open to collabs." width="100%" />
+<br/>
+<a href="mailto:sendtoavinash@outlook.com"><img src="assets/link-email.svg?v=1" alt="Email sendtoavinash@outlook.com" width="49%" /></a>
+<a href="https://linkedin.com/in/sendtoavinash"><img src="assets/link-linkedin.svg?v=1" alt="LinkedIn" width="49%" /></a>
+<a href="https://github.com/sendtoavinash?tab=repositories"><img src="assets/link-github.svg?v=1" alt="GitHub repositories" width="49%" /></a>
+<a href="https://x.com/wanderlustengr"><img src="assets/link-x.svg?v=1" alt="X / Twitter" width="49%" /></a>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sendtoavinash) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sendtoavinash@outlook.com) 
-
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=plastic&logo=graphql&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=plastic&logo=heroku&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=plastic&logo=apachekafka) ![Elasticsearch](https://img.shields.io/badge/elasticsearch-%230377CC.svg?style=plastic&logo=elasticsearch&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=plastic&logo=javafx&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=plastic&logo=angular&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=plastic&logo=spring&logoColor=white) ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-%23005C0F.svg?style=plastic&logo=Thymeleaf&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=plastic&logo=WordPress&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=plastic&logo=Apache%20Maven&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=plastic&logo=apache-tomcat&logoColor=black) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=plastic&logo=jenkins&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=plastic&logo=redis&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=plastic&logo=Hibernate&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=plastic&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=plastic&logo=bitbucket&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=plastic&logo=selenium&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=plastic&logo=testing-library&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=plastic&logo=elasticsearch) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=plastic&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=plastic&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=plastic&logo=grafana&logoColor=white) ![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=plastic&logo=splunk&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=plastic&logo=sonarqube&logoColor=4E9BCD) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=plastic&logo=swagger&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=plastic&logo=Prometheus&logoColor=white) ![OpenAPI Specification](https://img.shields.io/badge/openapiinitiative-%23000000.svg?style=plastic&logo=openapiinitiative&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=sendtoavinash&theme=transparent&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=sendtoavinash&theme=transparent&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=sendtoavinash&theme=transparent&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=sendtoavinash&theme=transparent&no-frame=true&no-bg=true&margin-w=4)
-
----
-[![](https://visitcount.itsvg.in/api?id=sendtoavinash&icon=0&color=0)](https://visitcount.itsvg.in)
+</div>
